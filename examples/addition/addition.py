@@ -1,5 +1,7 @@
 import tensorflow as tf
 
+import utils.transport
+import utils.session
 # check tensorflow version is 2.x 
 tf_major_version = tf.__version__.split('.')[0]
 assert tf_major_version == '2'
